@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atributos: ID y Class</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+            
+        }
+        .volver {
+            display: inline-block;
+            margin-bottom: 20px;
+            color: #3498db;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .tarjeta-info {
+            background-color: white;
+            border-left: 5px solid #2ecc71;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 4px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+        }
+        #alerta-destacada {
+            background-color: #2ecc71;
+            color: rgb(24, 1, 1);
+            padding: 15px;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+        code {
+            background-color: #eee;
+            padding: 2px 4px;
+            border-radius: 4px;
+            font-family: monospace;
+        }
+    </style>
+</head>
+<body>
+   
+    <a class="volver" href="index.html">&larr; Volver al Menú</a>
+
+    <h1>Atributos Globales: ID y Class</h1>
+
+    <p>En HTML, los atributos nos permiten identificar y estructurar nuestros elementos para luego aplicarles estilos con CSS o comportamientos con JavaScript.</p>
+
+    <div class="tarjeta-info">
+        <h3>El atributo <code>class</code> (Clase)</h3>
+        <p>Se utiliza para identificar <strong>varios elementos</strong> que comparten el mismo estilo o comportamiento. Puedes usar la misma clase en tantos elementos como quieras en una sola página</p>
+        <p><em>Ejemplo en código:</em> <code>&lt;div class="tarjeta-info"&gt;</code></p>
+    </div>
+
+    <div class="tarjeta-info">
+        <h3>Otra tarjeta con la misma <code>class</code></h3>
+        <p>¿Ves? Este bloque de texto utiliza exactamente la misma clase que el anterior, por lo que hereda automáticamente el mismo diseño visual sin repetir código CSS.</p>
+    </div>
+
+    <div id="alerta-destacada">
+        <h3>El atributo <code>id</code> (Identificador Único)</h3>
+        <p>Se utiliza para identificar a <strong>un único elemento específico</strong> en toda la página web. No debe repetirse en ningún otro elemento del mismo archivo HTML.</p>
+        <p><em>Ejemplo en código:</em> <code>&lt;div id="alerta-destacada"&gt;</code></p>
+    </div>
+
+</body>
+</html>
